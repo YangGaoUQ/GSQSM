@@ -1,29 +1,47 @@
-<!-- Overall Framework -->
-<p align="center">
-  <img src="figures/framework.jpg" width="880" alt="GS-QSM overall framework and Swin-Unet architecture">
-</p>
+GS-QSM: Reformulating Quantitative Susceptibility
+Mapping with Learnable 3D Gaussian Primitives
 
-<!-- 2019 QSM Challenge -->
-<p align="center">
-  <img src="figures/challenge.jpg" width="880" alt="2019 QSM Challenge visual comparison">
-</p>
+IEEE BIBM 2026 | Accepted Paper
 
-<!-- Ablation Study -->
-<p align="center">
-  <img src="figures/ablation.jpg" width="720" alt="Ablation study over optimization iterations">
-</p>
+作者信息及所属机构
 
-<!-- Robustness Analysis -->
-<p align="center">
-  <img src="figures/robustness.jpg" width="880" alt="Reconstruction under different acquisition orientations and resolutions">
-</p>
+Overview
+    论文概述
 
-<!-- In Vivo Reconstruction -->
-<p align="center">
-  <img src="figures/in_vivo.jpg" width="880" alt="In vivo reconstruction comparisons">
-</p>
+Motivation and contributions
+    研究动机与创新点
 
-<!-- ROI Analysis -->
-<p align="center">
-  <img src="figures/roi.jpg" width="780" alt="ROI analysis comparing GS-QSM and other methods to COSMOS">
-</p>
+Method
+    framework.jpg
+    Stage 1 — Gaussian primitive initialization
+    Stage 2 — Physics-guided Gaussian optimization
+    Stage 3 — Refinement and denoising
+
+Results
+    2019 QSM Challenge
+        定量实验表格
+        challenge.jpg
+    Ablation study
+        消融实验表格
+        ablation.jpg
+    Robustness Analysis
+        robustness.jpg
+    In vivo reconstruction
+        in_vivo.jpg
+    ROI analysis
+        roi.jpg
+    Reconstruction time
+
+Quick start
+    环境配置
+    运行指令
+    论文实验参数
+
+Repository structure
+
+Limitations
+
+Citation
+    BibTeX
+
+Contact
