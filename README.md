@@ -1,3 +1,4 @@
+
 # GS-QSM: Reformulating Quantitative Susceptibility Mapping with Learnable 3D Gaussian Primitives
 
 **IEEE BIBM 2026 | Accepted Paper**
@@ -25,8 +26,13 @@ QSM dipole inversion is ill-posed because the dipole kernel contains zero and ne
 
 ## Method
 
-<p align="center"><img src="figures/bibm2026/framework.png" width="880" alt="GS-QSM overall framework and Swin-Unet architecture"></p>
-<p align="center"><em>Overall GS-QSM framework and architecture of the lightweight Swin-Unet refiner (Fig. 1).</em></p>
+<p align="center">
+  <img src="figures/framework.png" width="880" alt="GS-QSM overall framework and Swin-Unet architecture">
+</p>
+
+<p align="center">
+  <em>Overall GS-QSM framework and architecture of the lightweight Swin-Unet refiner (Fig. 1).</em>
+</p>
 
 ### Stage 1 — Gaussian primitive initialization
 
@@ -73,8 +79,13 @@ Values are ordered as Sim1SNR1 / Sim1SNR2 / Sim2SNR1 / Sim2SNR2.
 
 </details>
 
-<p align="center"><img src="figures/bibm2026/challenge.png" width="880" alt="2019 QSM Challenge visual comparison"></p>
-<p align="center"><em>Susceptibility reconstructions and error maps on representative challenge settings (Fig. 3).</em></p>
+<p align="center">
+  <img src="figures/challenge.png" width="880" alt="2019 QSM Challenge visual comparison">
+</p>
+
+<p align="center">
+  <em>Susceptibility reconstructions and error maps on representative challenge settings (Fig. 3).</em>
+</p>
 
 ### Ablation study
 
@@ -84,29 +95,49 @@ Values are ordered as Sim1SNR1 / Sim1SNR2 / Sim2SNR1 / Sim2SNR2.
 | Gaussian + Swin-Unet | 54.06 | 48.88 | 68.43 |
 | Gaussian + Swin-Unet + CFR | **53.55** | **38.01** | **73.12** |
 
-<p align="center"><img src="figures/bibm2026/ablation.png" width="720" alt="Ablation study over optimization iterations"></p>
-<p align="center"><em>Effects of the Swin-Unet refiner and CFR module (Fig. 2).</em></p>
+<p align="center">
+  <img src="figures/ablation.png" width="720" alt="Ablation study over optimization iterations">
+</p>
+
+<p align="center">
+  <em>Effects of the Swin-Unet refiner and CFR module (Fig. 2).</em>
+</p>
 
 ### Robustness to acquisition orientation and resolution
 
 GS-QSM was evaluated on simulated pathological data under different acquisition orientations and spatial resolutions. The mean reconstructed susceptibilities of simulated hemorrhage and calcification lesions were 0.96 ppm and −0.22 ppm, respectively, compared with ground-truth values of 1.00 ppm and −0.20 ppm.
 
-<p align="center"><img src="figures/bibm2026/robustness.png" width="880" alt="Reconstruction under different acquisition orientations and resolutions"></p>
-<p align="center"><em>Comparisons on simulated pathological data under two acquisition settings (Fig. 4).</em></p>
+<p align="center">
+  <img src="figures/robustness.png" width="880" alt="Reconstruction under different acquisition orientations and resolutions">
+</p>
+
+<p align="center">
+  <em>Comparisons on simulated pathological data under two acquisition settings (Fig. 4).</em>
+</p>
 
 ### In vivo reconstruction
 
 GS-QSM preserves tissue contrast and susceptibility structures while reducing visible artifacts in representative healthy, intracranial hemorrhage, multiple sclerosis, and glioblastoma cases.
 
-<p align="center"><img src="figures/bibm2026/in_vivo.png" width="880" alt="In vivo reconstruction comparisons"></p>
-<p align="center"><em>Representative healthy and pathological in vivo reconstructions (Fig. 5).</em></p>
+<p align="center">
+  <img src="figures/in_vivo.png" width="880" alt="In vivo reconstruction comparisons">
+</p>
+
+<p align="center">
+  <em>Representative healthy and pathological in vivo reconstructions (Fig. 5).</em>
+</p>
 
 ### ROI-based susceptibility analysis
 
 Across five deep gray matter regions (GP, SN, PU, CN, RN) from five healthy subjects, GS-QSM achieved an average susceptibility measurement error of less than 3% relative to COSMOS.
 
-<p align="center"><img src="figures/bibm2026/roi.png" width="780" alt="ROI analysis comparing GS-QSM and other methods to COSMOS"></p>
-<p align="center"><em>ROI susceptibility measurements with COSMOS as the reference (Fig. 6).</em></p>
+<p align="center">
+  <img src="figures/roi.png" width="780" alt="ROI analysis comparing GS-QSM and other methods to COSMOS">
+</p>
+
+<p align="center">
+  <em>ROI susceptibility measurements with COSMOS as the reference (Fig. 6).</em>
+</p>
 
 ### Reconstruction time
 
