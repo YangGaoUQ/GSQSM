@@ -1,14 +1,5 @@
 # GS-QSM: Reformulating Quantitative Susceptibility Mapping with Learnable 3D Gaussian Primitives
 
-**IEEE BIBM 2026 | Accepted Paper**
-
-**Zeji Xiong**<sup>1</sup>, Ang Gao<sup>1</sup>, Rui Jin<sup>1</sup>, Ruixi Zhou<sup>3</sup>, Min Zeng<sup>1</sup>, Min Li<sup>1</sup>, Hongfu Sun<sup>2</sup>, Yang Gao<sup>1,*</sup>
-
-<sup>1</sup> School of Computer Science and Engineering, Central South University, Changsha, China  
-<sup>2</sup> School of Engineering, University of Newcastle, Callaghan, New South Wales, Australia  
-<sup>3</sup> Beijing University of Posts and Telecommunications, Beijing, China  
-<sup>*</sup> Corresponding author: Yang Gao (yang.gao@csu.edu.cn)
-
 ## Overview
 
 GS-QSM is a fully unsupervised, scan-specific framework for quantitative susceptibility mapping (QSM) based on physics-guided Gaussian splatting. Instead of directly optimizing a dense voxel grid, it represents tissue susceptibility as a collection of continuous, learnable 3D Gaussian primitives. These primitives are optimized using the acquisition-specific QSM dipole forward model, without paired training data or pretrained weights.
