@@ -14,6 +14,18 @@ QSM dipole inversion is ill-posed because the dipole kernel contains zero and ne
 - **Physics-guided scan-specific optimization:** differentiable splatting and adaptive density control under field-domain consistency, without paired training data.
 - **Residual refinement and reliability-guided denoising:** a lightweight Swin-Unet corrects residual errors, followed by CFR-guided optimization to suppress noise and improve reconstruction fidelity.
 
+## 3D Gaussian Visualization
+
+<p align="center">
+  <img src="figures/gs_initialize.gif" width="800"
+       alt="3D Gaussian Primitive Initialization">
+</p>
+
+<p align="center">
+  <em>3D visualization of initialized Gaussian primitives
+  before physics-guided optimization.</em>
+</p>
+
 ## Method
 
 <p align="center"><img src="figures/framework.jpg" width="880" alt="GS-QSM overall framework and Swin-Unet architecture"></p>
